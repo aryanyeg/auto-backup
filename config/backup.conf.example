@@ -1,0 +1,11 @@
+
+Backup configuration example
+Copy this to backup.conf and edit
+BACKUP_DEST_DIR="/backups/file-backups"
+BACKUP_INTERVAL_SECONDS=3600
+RETENTION_COUNT=5
+
+=== DIRS ===
+/home/username/Documents
+/etc/nginx
+/var/www/html
